@@ -1,0 +1,11 @@
+C:\Users\202310971\EComerce\ECommerce.Core\bin\Debug\net9.0\ECommerce.Core.deps.json
+C:\Users\202310971\EComerce\ECommerce.Core\bin\Debug\net9.0\ECommerce.Core.dll
+C:\Users\202310971\EComerce\ECommerce.Core\bin\Debug\net9.0\ECommerce.Core.pdb
+C:\Users\202310971\EComerce\ECommerce.Core\obj\Debug\net9.0\ECommerce.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\202310971\EComerce\ECommerce.Core\obj\Debug\net9.0\ECommerce.Core.AssemblyInfoInputs.cache
+C:\Users\202310971\EComerce\ECommerce.Core\obj\Debug\net9.0\ECommerce.Core.AssemblyInfo.cs
+C:\Users\202310971\EComerce\ECommerce.Core\obj\Debug\net9.0\ECommerce.Core.csproj.CoreCompileInputs.cache
+C:\Users\202310971\EComerce\ECommerce.Core\obj\Debug\net9.0\ECommerce.Core.dll
+C:\Users\202310971\EComerce\ECommerce.Core\obj\Debug\net9.0\refint\ECommerce.Core.dll
+C:\Users\202310971\EComerce\ECommerce.Core\obj\Debug\net9.0\ECommerce.Core.pdb
+C:\Users\202310971\EComerce\ECommerce.Core\obj\Debug\net9.0\ref\ECommerce.Core.dll
